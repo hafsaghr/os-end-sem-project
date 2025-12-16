@@ -1,0 +1,25 @@
+# Build directories
+build/
+builddir/
+
+# Python
+*.pyc
+__pycache__/
+*.egg-info/
+.venv/
+venv/
+zephyr-env/
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# SDK (too large to commit)
+zephyr-sdk-*/
